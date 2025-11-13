@@ -1,0 +1,22 @@
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*_old.php
+*_debug.php
+*_new.php
+*.md~
